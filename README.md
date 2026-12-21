@@ -98,4 +98,4 @@ Continuer à progresser en **développement logiciel et web full-stack**, décou
 - **GitHub :** [github.com/Caze1127](https://github.com/Caze1127)
 - **LinkedIn :** [Youssef Mohamed El Cadhi](https://www.linkedin.com/in/mohamed-youssef-el-cadhi-91b548303/)
 
-<p align="center"><sub>Merci de votre visite !</sub></p>\
+<p align="center"><sub>Merci de votre visite !</sub></p>
